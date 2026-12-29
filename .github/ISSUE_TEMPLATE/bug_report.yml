@@ -1,0 +1,84 @@
+name: Bug report
+description: Report a problem with SysScope
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please do not use this form for security issues; see the [security policy](https://github.com/loquetis/SysScope/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: SysScope version
+      description: Shown in Help > About, or in the published zip name (for example 1.0.0).
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      description: SysScope runs on Windows 10/11 x64. Tests and Core builds may run on other systems.
+      options:
+        - Windows 11 x64
+        - Windows 10 x64
+        - Other Windows
+        - Linux (build or tests only)
+        - macOS (build or tests only)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version or build
+      description: For example Windows 11 24H2 (build 26100).
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: false
+  - type: dropdown
+    id: target
+    attributes:
+      label: What were you querying?
+      options:
+        - Local computer
+        - Remote computer (DCOM / WMI)
+        - Remote computer (WinRM)
+        - Inventory scan of several computers
+        - Demo mode (--demo)
+        - Build, publish, or tests
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include computer name vs IP, alternate credentials, and the tab you were on if relevant. Do not paste real passwords.
+      placeholder: |
+        1. Start SysScope.exe
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, error messages, or screenshots
+      description: Paste messages from the status bar or error dialogs. Drag screenshots into this field. Redact serial numbers, credentials, and other private machine data.
+      render: shell
+    validations:
+      required: false

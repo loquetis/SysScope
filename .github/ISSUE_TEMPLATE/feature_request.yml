@@ -1,0 +1,62 @@
+name: Feature request
+description: Suggest an idea for SysScope
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Describe the problem and the change you would like.
+  - type: input
+    id: version
+    attributes:
+      label: SysScope version
+      description: The version you use today, if any.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Overview
+        - Hardware
+        - Software
+        - Services or Startup
+        - Inventory scan
+        - Export (HTML, JSON, or CSV)
+        - Remote access (DCOM / WinRM)
+        - Demo mode
+        - Build, packaging, or docs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What is difficult or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should SysScope do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Mockups, sample output, or related issues. Redact private machine data.
+    validations:
+      required: false
