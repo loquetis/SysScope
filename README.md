@@ -61,3 +61,7 @@ Local alternate credentials are ignored. The process runs as the signed-in user.
 - `Win32_VideoController.AdapterRAM` is a 32-bit value, so very large GPU memory is left blank.
 - Services and startup items are read-only. Startup enablement is shown only for Run keys that still exist.
 - The single-file executable unpacks native libraries on first launch. That takes longer than later launches.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
